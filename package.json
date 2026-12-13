@@ -1,0 +1,14 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BMI calculator for Web Technologies 2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
